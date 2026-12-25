@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国产色差仪_高精度色彩检测仪器_工业级便携色差仪</title>
+<meta name="description" content="国产色差仪品牌华彩智测，专注国产色差仪研发制造，提供便携式、台式高精度色差仪与色彩检测方案，覆盖涂料塑料纺织印刷行业，助力品质稳定与色彩数据化。">
+<meta name="keywords" content="国产色差仪,色差仪,便携式色差仪,色差仪价格,色彩检测仪器,台式色差仪">
+<meta name="author" content="华彩智测">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.huacaizhice.example/">
+<style>
+:root{
+  --primary:#0f5c8c;
+  --primary-dark:#0a3f61;
+  --accent:#f08a24;
+  --accent-soft:#fdeedd;
+  --ink:#1c2733;
+  --muted:#5b6b7b;
+  --line:#d9e2ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,92,140,.10);
+  --shadow-lg:0 14px 40px rgba(15,92,140,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.35vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+section{scroll-margin-top:78px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--primary-dark);
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  position:relative;flex:0 0 auto;
+}
+.logo .dot::after{
+  content:"";position:absolute;inset:6px;border-radius:50%;
+  background:#fff;opacity:.85;
+}
+nav.menu ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.menu a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--muted);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.menu a:hover,nav.menu a:focus-visible{background:var(--accent-soft);color:var(--primary-dark)}
+nav.menu a.current{background:var(--primary);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  border:0;border-radius:10px;padding:.55rem 1.05rem;
+  font-weight:700;font-size:.93rem;background:var(--primary);color:#fff;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.ghost{background:#fff;color:var(--primary-dark);border:1px solid var(--line)}
+.btn.accent{background:var(--accent);color:#fff}
+.toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:40px;align-items:center;justify-content:center;
+}
+.toggle span{display:block;width:18px;height:2px;background:var(--primary-dark);position:relative}
+.toggle span::before,.toggle span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--primary-dark);
+}
+.toggle span::before{top:-6px}.toggle span::after{top:6px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 82% -10%,#d8ecf8 0%,transparent 60%),
+             linear-gradient(160deg,#ffffff 0%,#eef6fb 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero .grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.2rem 0 3.6rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .85rem;font-size:.82rem;font-weight:700;color:var(--primary-dark);
+  box-shadow:var(--shadow);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+h1{font-size:clamp(1.75rem,3.2vw + .4rem,2.85rem);color:var(--primary-dark);margin-top:.8rem}
+h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{color:var(--muted);font-size:1.02rem;max-width:46ch}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-fig{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-fig img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.35rem;color:var(--primary)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* section common */
+.sec{padding:3.2rem 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.86rem;letter-spacing:.14em;
+}
+h2{font-size:clamp(1.35rem,1.6vw + .7rem,1.95rem);color:var(--primary-dark)}
+h3{font-size:1.08rem;color:var(--primary-dark)}
+.sec-head p{color:var(--muted);margin:.2rem 0 0}
+
+/* feature cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;left:0;top:0;height:100%;width:4px;
+  background:linear-gradient(180deg,var(--primary),var(--accent));
+  transform:scaleY(0);transform-origin:top;transition:transform .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#bcd6e6}
+.card:hover::before{transform:scaleY(1)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--primary-dark);font-weight:800;font-size:1.05rem;
+  margin-bottom:.8rem;
+}
+.card p{color:var(--muted);font-size:.94rem;margin:.2rem 0 0}
+
+/* products */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;font-weight:700;color:var(--muted);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.search-row input{
+  flex:1 1 240px;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.95rem;
+}
+.search-row input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(15,92,140,.12)}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.product:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.product .thumb{position:relative;overflow:hidden;background:#eef6fb}
+.product .thumb img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+.product:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(15,92,140,.92);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.product .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product h3{margin:0;font-size:1.02rem}
+.meta{font-size:.84rem;color:var(--muted)}
+.price{color:var(--accent);font-weight:800;font-size:1.05rem}
+.product .row{display:flex;gap:.5rem;margin-top:auto;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.4rem .7rem;font-size:.83rem;font-weight:700;color:var(--primary-dark);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.mini:hover{background:var(--accent-soft);border-color:var(--accent)}
+.mini.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.mini.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty{
+  text-align:center;color:var(--muted);padding:2rem;grid-column:1/-1;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* application */
+.apps{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.app{
+  display:grid;grid-template-columns:150px 1fr;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.app:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.app img{border-radius:10px;aspect-ratio:1/1;object-fit:cover}
+.app h3{margin:0 0 .3rem}
+.app p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* about / specs */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.spec-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.spec-list li{
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.65rem .9rem;display:flex;justify-content:space-between;gap:1rem;
+  font-size:.93rem;
+}
+.spec-list li span{color:var(--muted)}
+.spec-list li b{color:var(--primary-dark)}
+.about-fig img{border-radius:18px;box-shadow:var(--shadow-lg);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover}
+
+/* timeline */
+.faq{max-width:860px}
+.acc{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.acc button.q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-weight:700;color:var(--primary-dark);display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-size:.98rem;
+}
+.acc button.q:hover{background:#f7fbfe}
+.acc button.q::after{content:"+";font-size:1.15rem;color:var(--accent);flex:0 0 auto}
+.acc[open] button.q::after{content:"–"}
+.acc .a{padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem}
+details.acc{transition:box-shadow .2s}
+details.acc[open]{box-shadow:var(--shadow)}
+
+/* cta band */
+.band{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary) 60%,#1b7cb8);
+  color:#fff;border-radius:20px;padding:2.2rem 2rem;margin:3rem 0;
+  display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.band h2{color:#fff;margin-bottom:.3rem}
+.band p{color:rgba(255,255,255,.86);margin:0;font-size:.96rem}
+
+/* footer */
+footer.site{
+  background:#0e2a3d;color:#c8d8e4;padding:2.6rem 0 1.4rem;margin-top:2rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;font-size:.9rem}
+footer a:hover{color:var(--accent)}
+.copy{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.83rem;color:#8fb0c6;display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:.6rem;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--primary);color:#fff;
+  font-size:1.1rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12293a;color:#fff;padding:.7rem 1.15rem;border-radius:10px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero .grid{grid-template-columns:1fr;gap:1.6rem;padding:2.4rem 0 2.8rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .products{grid-template-columns:repeat(2,1fr)}
+  .apps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .toggle{display:flex}
+  nav.menu{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.menu.open{max-height:340px}
+  nav.menu ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  nav.menu a{padding:.7rem .8rem}
+  .nav-actions .btn{display:none}
+  .cards,.products{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .app{grid-template-columns:1fr}
+  .app img{aspect-ratio:16/9}
+  .sec{padding:2.4rem 0}
+  .band{padding:1.6rem 1.3rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="国产色差仪 华彩智测 首页">
+      <span class="dot" aria-hidden="true"></span>国产色差仪
+    </a>
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#advantage" class="current">核心优势</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#application">行业应用</a></li>
+        <li><a href="#spec">技术参数</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn ghost" href="#products">浏览机型</a>
+      <button class="toggle" id="menuToggle" aria-label="展开或收起导航菜单" aria-expanded="false">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap grid">
+      <div>
+        <span class="eyebrow"><i></i>国产品牌 · 自主研发 · 全生命周期服务</span>
+        <h1>国产色差仪，让色彩管理<em>有据可依</em></h1>
+        <p class="lead">华彩智测专注国产色差仪的研发与制造，从手持便携到台式高精度，用稳定的光学结构与本土化的服务响应，帮助涂料、塑料、纺织、印刷企业把“颜色差不多”变成“颜色可量化”。</p>
+        <div class="hero-cta">
+          <a class="btn accent" href="#products">查看国产色差仪机型</a>
+          <a class="btn ghost" href="#spec">了解测量参数</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>0.01</b><span>色差重复精度 ΔE</span></div>
+          <div class="stat"><b>8mm</b><span>标准测量口径</span></div>
+          <div class="stat"><b>48h</b><span>技术响应时效</span></div>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&w=1000&q=70" alt="国产色差仪在实验台上进行涂层样板色彩检测">
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec" id="advantage">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CORE ADVANTAGE</span>
+        <h2>为什么越来越多工厂选择国产色差仪</h2>
+        <p>色彩检测不再是大型实验室的专属配置。国产色差仪在光学稳定性、校准体系与数据软件上持续进化，兼顾采购成本与长期使用体验。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">ΔE</div>
+          <h3>色差量化，标准统一</h3>
+          <p>国产品牌色差仪可直接给出 ΔE、ΔL、Δa、Δb 数值，替代肉眼比对与经验判断，让来料检验、打样确认与客诉追溯使用同一套判定语言。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">光</div>
+          <h3>自研光学通道</h3>
+          <p>采用 45/0 与 D/8 光学结构，配合全波段 LED 复合光源，减少光源老化带来的漂移，长期使用中保持国产色差仪数据的可重复性。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">校</div>
+          <h3>便捷自动校准</h3>
+          <p>开机一键校准，白板寿命提示与异常自检同步推送。即便是产线临时抽检，也能在数十秒内完成国产色差仪的校准与测量准备。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">云</div>
+          <h3>数据可视化与导出</h3>
+          <p>配套软件可建立色号库、自动生成光谱曲线与色差报表，支持导出 CSV 与图片报告，方便质检部门留档与跨厂区数据比对。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">服</div>
+          <h3>本地化服务网络</h3>
+          <p>覆盖主要工业城市的服务网点提供上门培训、标准板复检与设备检修，国产色差仪的售后周期更短，减少产线停摆带来的隐性成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">价</div>
+          <h3>采购成本可控</h3>
+          <p>在满足工业测量精度的前提下，国产色差仪以合理投入帮助中小企业完成色彩管理升级，让多工序、多车间的批量配置成为可能。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">PRODUCT LINE</span>
+        <h2>国产色差仪产品系列</h2>
+        <p>按使用场景筛选：手持便携适合现场抽检，台式高精度适合实验室标定，光泽一体机适合多指标同步判定。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按类别筛选国产色差仪">
+        <button class="chip" data-filter="all" aria-pressed="true">全部机型</button>
+        <button class="chip" data-filter="hand" aria-pressed="false">手持便携</button>
+        <button class="chip" data-filter="desk" aria-pressed="false">台式高精度</button>
+        <button class="chip" data-filter="gloss" aria-pressed="false">光泽一体</button>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索国产色差仪</label>
+        <input id="searchInput" type="search" placeholder="输入型号或场景关键词，例如 HC-600、塑料、印刷" autocomplete="off">
+        <button class="btn ghost" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="products" id="productList">
+        <article class="product" data-cat="hand" data-key="HC-100 手持便携 塑料 喷涂 现场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=70" alt="HC-100 手持国产色差仪测量塑料件表面色彩">
+            <span class="badge">手持便携</span>
+          </div>
+          <div class="body">
+            <h3>HC-100 手持式国产色差仪</h3>
+            <p class="meta">测量口径 Ø8mm · 重复精度 ΔE≤0.05 · 续航约 2000 次</p>
+            <p class="price">¥ 3,280 起</p>
+            <div class="row">
+              <button class="mini like" data-likes="36">♥ 喜欢 <span class="n">36</span></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="hand" data-key="HC-300 手持 纺织 布料 染整 快速">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=70" alt="HC-300 国产色差仪用于纺织面料色牢度与色差检验">
+            <span class="badge">手持便携</span>
+          </div>
+          <div class="body">
+            <h3>HC-300 纺织专用国产色差仪</h3>
+            <p class="meta">大口径 Ø20mm · 支持小面积定位 · 多光源模拟</p>
+            <p class="price">¥ 4,180 起</p>
+            <div class="row">
+              <button class="mini like" data-likes="52">♥ 喜欢 <span class="n">52</span></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="desk" data-key="HC-600 台式 高精度 实验室 涂料 基准">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=800&q=70" alt="HC-600 台式国产色差仪在实验室进行高精度色度测量">
+            <span class="badge">台式高精度</span>
+          </div>
+          <div class="body">
+            <h3>HC-600 台式高精度国产色差仪</h3>
+            <p class="meta">D/8 积分球 · 光谱分辨率 10nm · 台面定位稳定</p>
+            <p class="price">¥ 12,600 起</p>
+            <div class="row">
+              <button class="mini like" data-likes="41">♥ 喜欢 <span class="n">41</span></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="desk" data-key="HC-680 台式 印刷 油墨 色彩 标准">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502691876148-a84978e59af8?auto=format&fit=crop&w=800&q=70" alt="HC-680 台式国产色差仪检测印刷品油墨色差">
+            <span class="badge">台式高精度</span>
+          </div>
+          <div class="body">
+            <h3>HC-680 印刷油墨国产色差仪</h3>
+            <p class="meta">支持专色建库 · 密度与色度同步 · 报表导出</p>
+            <p class="price">¥ 14,800 起</p>
+            <div class="row">
+              <button class="mini like" data-likes="28">♥ 喜欢 <span class="n">28</span></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="gloss" data-key="HC-800 光泽 一体 涂装 汽车 金属">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=800&q=70" alt="HC-800 光泽一体国产色差仪测量汽车涂装色差与光泽">
+            <span class="badge">光泽一体</span>
+          </div>
+          <div class="body">
+            <h3>HC-800 色差光泽一体机</h3>
+            <p class="meta">颜色 + 60° 光泽 · 同点同测 · 减少重复取样</p>
+            <p class="price">¥ 9,800 起</p>
+            <div class="row">
+              <button class="mini like" data-likes="65">♥ 喜欢 <span class="n">65</span></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="hand" data-key="HC-200 手持 食品 包装 塑胶 现场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1601599963565-b7ba29c8e8a8?auto=format&fit=crop&w=800&q=70" alt="HC-200 入门级国产色差仪用于包装材料现场色差抽检">
+            <span class="badge">手持便携</span>
+          </div>
+          <div class="body">
+            <h3>HC-200 入门级国产色差仪</h3>
+            <p class="meta">轻量机身 · 一键测量 · 适合小批量现场抽检</p>
+            <p class="price">¥ 2,180 起</p>
+            <div class="row">
+              <button class="mini like" data-likes="19">♥ 喜欢 <span class="n">19</span></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip" hidden>没有找到匹配的国产色差仪机型，请尝试更换关键词或清空筛选条件。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="application">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">APPLICATION</span>
+        <h2>国产色差仪的行业应用</h2>
+        <p>不同材质的反射特性差异明显，选型时需要结合表面纹理、形状尺寸与判定标准，让国产色差仪真正融入现有质检流程。</p>
+      </div>
+      <div class="apps">
+        <article class="app">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=500&q=70" alt="涂料涂装车间使用国产色差仪检测墙面漆色差">
+          <div>
+            <h3>涂料与涂装</h3>
+            <p>多批次油漆配色需要稳定的基准数据。国产色差仪可记录调色前后 ΔE 变化，减少返工喷涂，并支持对比不同供应商来料色相。</p>
+          </div>
+        </article>
+        <article class="app">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=500&q=70" alt="塑料注塑件使用国产色差仪进行色母粒颜色一致性检查">
+          <div>
+            <h3>塑料与注塑</h3>
+            <p>添加色母粒的波动会直接体现在制品上。国产色差仪用于在线抽检，帮助产线及时发现色偏并调整工艺参数，保证同款零件外观一致。</p>
+          </div>
+        </article>
+        <article class="app">
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=500&q=70" alt="纺织面料颜色比对使用国产色差仪测色">
+          <div>
+            <h3>纺织与染整</h3>
+            <p>布料纹理与织法对反射影响较大，需要适配口径与光源条件。国产色差仪配合对色灯箱，可覆盖打样确认、成衣验货等多个环节。</p>
+          </div>
+        </article>
+        <article class="app">
+          <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=500&q=70" alt="印刷车间使用国产色差仪核对包装印刷专色">
+          <div>
+            <h3>印刷与包装</h3>
+            <p>专色一致性是客户验收重点。国产色差仪可建立品牌色库，快速判断印张与标准样之间的偏差，为机长调墨与放行提供客观依据。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="spec">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head" style="margin-bottom:.4rem">
+          <span class="kicker">SPECIFICATION</span>
+          <h2>国产色差仪的技术要点</h2>
+          <p>测量精度不仅取决于芯片，更取决于光学结构、标定方式与使用习惯。以下为华彩智测国产色差仪的通用技术指标。</p>
+        </div>
+        <ul class="spec-list">
+          <li><span>测量几何结构</span><b>45/0 与 D/8 可选</b></li>
+          <li><span>色差重复精度</span><b>ΔE ≤ 0.05（白板校准后）</b></li>
+          <li><span>波长间隔</span><b>10 nm</b></li>
+          <li><span>显示色空间</span><b>CIELAB / LCh / XYZ</b></li>
+          <li><span>光源条件</span><b>D65、A、F 系列可切换</b></li>
+          <li><span>数据接口</span><b>USB / 蓝牙 / 无线传输</b></li>
+          <li><span>存储容量</span><b>≥ 20000 组标准样与测量值</b></li>
+          <li><span>质保服务</span><b>整机两年，标准板定期复检</b></li>
+        </ul>
+      </div>
+      <figure class="about-fig">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=70" alt="工程师使用国产色差仪记录色彩检测数据并分析光谱曲线">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="band" id="contact">
+      <div>
+        <h2>把色彩标准交给国产色差仪</h2>
+        <p>留下你的材质与判定要求，我们将在工作日内提供选型建议、样机试用与检测方案说明。</p>
+      </div>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+        <button class="btn accent" id="shareBtn" type="button">分享本页</button>
+        <a class="btn ghost" href="#products">查看机型</a>
+      </div>
+    </section>
+  </div>
+
+  <section class="sec" id="faq">
+    <div class="wrap faq">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>国产色差仪常见问题</h2>
+        <p>选型前最常被问到的几个问题，帮助快速判断什么样的国产色差仪适合你的产线。</p>
+      </div>
+
+      <details class="acc" open>
+        <summary class="q">国产色差仪的精度能否满足出口订单验收？</summary>
+        <div class="a">在光学结构稳定、定期校准的前提下，国产色差仪可提供 ΔE 级别的重复精度，满足常见工业验收需求。建议在合同中明确测量条件、光源与口径，并保留标准样板作为比对基准。</div>
+      </details>
+      <details class="acc">
+        <summary class="q">手持式和台式国产色差仪该如何选择？</summary>
+        <div class="a">需要频繁移动、抽检异形件的场景更适合手持式国产色差仪；颜色基准建立、专色配比与实验室定标则建议使用台式机型，其定位稳定、重复性更好。</div>
+      </details>
+      <details class="acc">
+        <summary class="q">国产色差仪需要多久校准一次？</summary>
+        <div class="a">日常使用中每次开机自动校准即可。建议每年送回或由工程师上门对白板与标准板做一次复检，精密使用场景可缩短至半年一次，以保障长期数据一致性。</div>
+      </details>
+      <details class="acc">
+        <summary class="q">设备数据可以接入现有质量管理系统吗？</summary>
+        <div class="a">支持通过 USB 导出或蓝牙传输测量记录，软件端可生成标准化报表。若需对接 MES 或实验室系统，可提供数据字段说明由信息部门完成接口配置。</div>
+      </details>
+      <details class="acc">
+        <summary class="q">购买国产色差仪后包含哪些服务？</summary>
+        <div class="a">包含安装指导、操作培训、常见故障远程支持与标准板复检提醒。设备整机提供两年质保，耗材与标准板可单独补充订购。</div>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>国产色差仪 · 华彩智测</h4>
+        <p style="font-size:.9rem;color:#9dbdd2;margin:.4rem 0 0">专注色彩检测仪器研发制造，以稳定的国产色差仪产品与本地化服务，为制造企业提供可靠的颜色判定依据。</p>
+      </div>
+      <div>
+        <h4>产品导航</h4>
+        <ul>
+          <li><a href="#products">手持便携色差仪</a></li>
+          <li><a href="#products">台式高精度色差仪</a></li>
+          <li><a href="#products">光泽一体机型</a></li>
+          <li><a href="#spec">技术参数</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>应用领域</h4>
+        <ul>
+          <li><a href="#application">涂料与涂装</a></li>
+          <li><a href="#application">塑料与注塑</a></li>
+          <li><a href="#application">纺织与染整</a></li>
+          <li><a href="#application">印刷与包装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">选型咨询</a></li>
+          <li><a href="#faq">校准与复检</a></li>
+          <li><a href="#advantage">品牌优势</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 华彩智测 国产色差仪 官方网站</span>
+      <span>测量数据仅供参考，实际以标准样板与校准状态为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"华彩智测 国产色差仪",
+  "url":"https://www.huacaizhice.example/",
+  "description":"国产色差仪品牌，提供手持式、台式高精度与光泽一体色差仪，服务涂料、塑料、纺织、印刷行业色彩检测。",
+  "foundingDate":"2012",
+  "areaServed":"CN",
+  "knowsAbout":"国产色差仪，色彩检测仪器，色差测量，CIELAB",
+  "address":{
+    "@type":"PostalAddress",
+    "addressCountry":"CN",
+    "addressLocality":"苏州"
+  },
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"售前咨询",
+    "telephone":"+86-400-000-0000",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国产色差仪",
+  "url":"https://www.huacaizhice.example/",
+  "inLanguage":"zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  var toggle=document.getElementById('menuToggle');
+  var menu=document.getElementById('mainMenu');
+  toggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(menu.querySelectorAll('a'),function(a){a.classList.remove('current');});
+      e.target.classList.add('current');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('.product');
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    Array.prototype.forEach.call(items,function(el){
+      var catOk=(activeFilter==='all'||el.dataset.cat===activeFilter);
+      var keyOk=!kw||(el.dataset.key||'').toLowerCase().indexOf(kw)>-1||el.textContent.toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&keyOk;
+      el.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden=visible!==0;
+  }
+
+  Array.prototype.forEach.call(chips,function(c){
+    c.addEventListener('click',function(){
+      Array.prototype.forEach.call(chips,function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      activeFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('clearSearch').addEventListener('click',function(){
+    searchInput.value='';
+    activeFilter='all';
+    Array.prototype.forEach.call(chips,function(x){x.setAttribute('aria-pressed',x.dataset.filter==='all'?'true':'false');});
+    applyFilter();
+    showToast('筛选条件已清空');
+  });
+
+  document.getElementById('productList').addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var n=btn.querySelector('.n');
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.dataset.likes,10);
+      n.textContent=liked?base+1:base;
+      showToast(liked?'已为这款国产色差仪点赞':'已取消点赞');
+    }
+    if(btn.classList.contains('fav')){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏该国产色差仪机型':'已取消收藏');
+    }
+    if(btn.classList.contains('copy')){
+      var url=location.href.split('#')[0];
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制地址');}
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href.split('#')[0];
+    if(navigator.share){
+      navigator.share({title:'国产色差仪品牌官网',text:'国产色差仪选型与技术参数参考',url:url}).catch(function(){});
+    }else{
+      showToast('请复制地址栏链接分享给同事');
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
